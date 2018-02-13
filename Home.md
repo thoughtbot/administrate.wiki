@@ -1,1 +1,1 @@
-# Home
+Administrate is a framework for creating flexible, powerful admin dashboards in Rails.
