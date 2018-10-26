@@ -5,3 +5,4 @@ A simple list of plugin gems can be viewed as [reverse dependencies](https://rub
 * CKEditor: [administrate-field-ckeditor](https://github.com/jemcode/administrate-field-ckeditor)
 * EnumerateIt: [administrate-field-enumerate](https://github.com/SourceLabsLLC/administrate-field-enumerate)
 * Image: [administrate-field-image](https://github.com/thoughtbot/administrate-field-image)
+* Markdown (using [SimpleMDE](https://github.com/sparksuite/simplemde-markdown-editor)) [administrate-field-simple_mde_markdown](https://github.com/wearefuturegov/administrate-field-simple_mde_markdown)
