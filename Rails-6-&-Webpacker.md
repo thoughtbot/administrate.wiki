@@ -294,4 +294,4 @@ If done right, the only javascript _asset_ left is the administrate one. If it i
 
 ## Rejoice
 
-That's it.
+That's it. If you want to load the stylesheet through webpacker as well, create a new css pack, and move over the entire administrate directory. Same steps as above but then for the stylesheet 💯 
