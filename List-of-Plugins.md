@@ -46,6 +46,7 @@ Various new fields, alphabetically ordered by gem name.
 | [`administrate-field-json`](https://github.com/eddietejeda/administrate-field-json) | **JSON** field plugin for Administrate |
 | [`administrate-field-jsontable`](https://github.com/valiot/administrate-field-json-to-table) | **JSON to table** field plugin for Administrate |
 | [`admininistrate-field-lat_lng`](https://github.com/fishpercolator/administrate-field-lat_lng) | Adds an Administrate::Field::LatLng for viewing & editing **latitude/longitude** fields on a map |
+| [`administrate-field-lazy_belongs_to`](https://github.com/XPBytes/administrate-field-lazy_belongs_to) | A belongs to-like field that lazily loads candidates from a custom endpoint. |
 | [`administrate-field-list`](https://github.com/potato2003/administrate-field-list) | simple plugin in order to be able to view and edit serialized list within Administrate. |
 | [`administrate-field-markdown`](https://github.com/danbee/administrate-field-markdown) | Markdown field plugin for Administrate |
 | [`administrate-field-money`](https://github.com/zooppa/administrate-field-money) | A plugin to deal with **money** in Administrate |
