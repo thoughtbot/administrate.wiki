@@ -12,6 +12,7 @@ These gems add new features to `Administrate`.
 | [`administrate-default_order`](https://github.com/XPBytes/administrate-default_order) | Add default ordering to Administrate controllers |
 | [`administrate_exportable`](https://github.com/SourceLabsLLC/administrate_exportable) | Simple plugin to add CSV export feature to Administrate |
 | [`administrate-serialized_fields`](https://github.com/XPBytes/administrate-serialized_fields) | Automatically deserialize administrate fields on form submit. |
+| [`administrate_collapsible_navigation`](https://github.com/SourceLabsLLC/administrate_collapsible_navigation) | Collapsible navigation sidebar |
 
 ## Fields
 
