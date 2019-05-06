@@ -217,7 +217,7 @@ As you can see, all this does is load the correct pack in the head and stop incl
 
 ## Update stylesheet
 
-In order to work with the flatpickr css, and potentially actionpicker, generate the stylesheets layout via the generator, then open `app/assets/stylesheets/admininistrate/application.scss`:
+In order to work with the flatpickr css, and potentially actionpicker, generate the stylesheets layout via the generator, then open `app/assets/stylesheets/administrate/application.scss`:
 
 ```scss
 @charset "utf-8";
