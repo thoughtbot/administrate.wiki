@@ -21,6 +21,7 @@ Various new fields, alphabetically ordered by gem name.
 | gem | description |
 |-----|-------------|
 | [`administrate-field-active_storage`](https://github.com/Dreamersoul/administrate-field-active_storage) | Administrate fields for **active storage** | 
+| [`administrate-field-acts_as_taggable`](https://github.com/apsislabs/administrate-field-acts_as_taggable) | Administrate fields for **ActsAsTaggableOn** |
 | [`administrate-field-belongs_to_search`](https://github.com/fishbrain/administrate-field-belongs_to_search) | Add support to search through (potentially large) belongs_to associations in your Administrate dashboards. |
 | [`administrate-field-boolean_emoji`](https://github.com/zooppa/administrate-field-boolean_emoji) | A plugin to visually display **boolean** fields in Administrate |
 | [`administrate-field-boolean_to_yes_no`](https://github.com/headwayio/administrate-field-boolean_to_yes_no) | Custom Administrate field boolean_to_yes_no |
