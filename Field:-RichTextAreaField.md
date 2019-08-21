@@ -1,5 +1,11 @@
 In order to use administrate with ActionText, create a new `RichTextAreaField`.
 
+Execute generate command.
+
+```bash
+$ rails g administrate:field rich_text_area
+```
+
 Create `app/fields/rich_text_area_field.rb`
 ```ruby
 require "administrate/field/text"
