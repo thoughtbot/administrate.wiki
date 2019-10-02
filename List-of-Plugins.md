@@ -45,6 +45,7 @@ Various new fields, alphabetically ordered by gem name.
 | [`administrate-field-hyperlink`](https://github.com/XPBytes/administrate-field-hyperlink) | A string field that shows a hyperlink. |
 | [`administrate-field-image`](https://rubygems.org/gems/administrate-field-image) | Official **Image** field plugin for Administrate |
 | [`administrate-field-i18n_enum`](https://github.com/iwasaki-d/administrate-i18n_enum) | A plugin to **i18n enum** attribute select box in Administrate. |
+| [`administrate-field-jsonb`](https://github.com/codica2/administrate-field-jsonb) | **JSON** / **JSONB** field plugin with `show` customization for Administrate |
 | [`administrate-field-json`](https://github.com/eddietejeda/administrate-field-json) | **JSON** field plugin for Administrate |
 | [`administrate-field-jsontable`](https://github.com/valiot/administrate-field-json-to-table) | **JSON to table** field plugin for Administrate |
 | [`admininistrate-field-lat_lng`](https://github.com/fishpercolator/administrate-field-lat_lng) | Adds an Administrate::Field::LatLng for viewing & editing **latitude/longitude** fields on a map |
