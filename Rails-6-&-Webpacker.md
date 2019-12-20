@@ -37,8 +37,8 @@ require("../administrate/index")
 One level up (in `javascript`) create a new folder with one file `administrate/index.js`:
 
 ```javascript
-import './components/table'
-import './components/date_time_picker'
+import '../components/table'
+import '../components/date_time_picker'
 ```
 
 ### Date & Time picker
