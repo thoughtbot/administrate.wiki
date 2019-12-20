@@ -222,31 +222,31 @@ In order to work with the flatpickr css, and potentially actionpicker, generate 
 ```scss
 @charset "utf-8";
 
-@import "reset/normalize";
+@import "administrate/reset/normalize";
 
-@import "library/clearfix";
-@import "library/data-label";
-@import "library/variables";
+@import "administrate/library/clearfix";
+@import "administrate/library/data-label";
+@import "administrate/library/variables";
 
-@import "base/forms";
-@import "base/layout";
-@import "base/lists";
-@import "base/tables";
-@import "base/typography";
+@import "administrate/base/forms";
+@import "administrate/base/layout";
+@import "administrate/base/lists";
+@import "administrate/base/tables";
+@import "administrate/base/typography";
 
-@import "components/app-container";
-@import "components/attributes";
-@import "components/buttons";
-@import "components/cells";
-@import "components/field-unit";
-@import "components/flashes";
-@import "components/form-actions";
-@import "components/main-content";
-@import "components/navigation";
-@import "components/pagination";
-@import "components/search";
+@import "administrate/components/app-container";
+@import "administrate/components/attributes";
+@import "administrate/components/buttons";
+@import "administrate/components/cells";
+@import "administrate/components/field-unit";
+@import "administrate/components/flashes";
+@import "administrate/components/form-actions";
+@import "administrate/components/main-content";
+@import "administrate/components/navigation";
+@import "administrate/components/pagination";
+@import "administrate/components/search";
 
-@import "utilities/text-color";
+@import "administrate/utilities/text-color";
 
 @import "trix/dist/trix";
 
