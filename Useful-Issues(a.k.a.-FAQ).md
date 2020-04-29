@@ -1,4 +1,4 @@
-Administrate doesn't have a document completely, but there are many solutions in Issues.
+Administrate isn't documented completely, but there are many solutions in Issues.
 Before writing document, let's pick up and sort useful documents from our issues.
 
 ## Treating Enum
