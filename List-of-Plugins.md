@@ -32,6 +32,7 @@ Various new fields, alphabetically ordered by gem name.
 | [`administrate-field-collection_select`](https://github.com/headwayio/administrate-field-collection_select) | Custom Administrate field collection_select |
 | [`administrate-field-color`](https://github.com/danbee/administrate-field-color) | **Color** field plugin for Administrate |
 | [`administrate-field-country`](https://github.com/zooppa/administrate-field-country) | A plugin to deal with **country selection** in Administrate |
+| [`administrate-field-tinymce`](https://github.com/keshavbiswa/administrate-field-tinymce) | A plugin to use the **Trix** WYSIWYG editor in Administrate |
 | [`administrate-field-date_picker`](https://github.com/zooppa/administrate-field-date_picker) | A plugin to select dates with a **date picker** in Administrate |
 | [`administrate-field-enum`](https://github.com/valiot/administrate-field-enum) | **Enum** field plugin for Administrate |
 | [`administrate-field-enumerate`](https://github.com/SourceLabsLLC/administrate-field-enumerate) | enumerate_it field plugin for Administrate |
