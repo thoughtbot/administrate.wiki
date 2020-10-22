@@ -245,6 +245,7 @@ In order to work with the flatpickr css, and potentially actionpicker, generate 
 @import "administrate/utilities/text-color";
 
 @import "trix/dist/trix";
+@import "selectize";
 
 // We need to override trix.css’s image gallery styles to accommodate the
 // <action-text-attachment> element we wrap around attachments. Otherwise,
