@@ -1,4 +1,5 @@
 I followed the guide on how to set up action text with administrate gem
+
 [https://github.com/thoughtbot/administrate/wiki/Field:-RichTextAreaField](https://github.com/thoughtbot/administrate/wiki/Field:-RichTextAreaField)
 
 [https://github.com/thoughtbot/administrate/wiki/Rails-6-&-Webpacker](https://github.com/thoughtbot/administrate/wiki/Rails-6-&-Webpacker)
