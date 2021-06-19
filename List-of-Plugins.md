@@ -65,7 +65,7 @@ Various new fields, alphabetically ordered by gem name.
 | [`administrate-field-select_essential`](https://github.com/headwayio/administrate-field-select_essential) | Custom Administrate field select_essential |
 | [`administrate-field-shrine`](https://github.com/catsky/administrate-field-shrine) | Integrates **Shrine** as a field for Administrate in Rails apps. |
 | [`administrate-field-simple_markdown`](https://github.com/zooppa/administrate-field-simple_markdown) | A plugin to handle **Markdown** text in Administrate |
-| [`administrate-field-simple_mde_markdown`](https://github.com/sparksuite/simplemde-markdown-editor) | A plugin for markdown fields in Administrate using **SimpleMDE** |
+| [`administrate-field-simple_mde_markdown`](https://github.com/wearefuturegov/administrate-field-simple_mde_markdown) | A plugin for markdown fields in Administrate using **SimpleMDE** |
 | [`administrate-field-state_machine`](https://github.com/zooppa/administrate-field-state_machine) | A plugin to handle **state machine** attributes in Administrate |
 | [`administrate-field-time`](https://github.com/valiot/administrate-field-time) | **Time** field plugin for Administrate | 
 | [`administrate-field-trix`](https://github.com/appjumpstart/administrate-field-trix) | A plugin to use the **Trix** WYSIWYG editor in Administrate |
