@@ -80,6 +80,7 @@ UI plugins, alphabetically ordered by gem name.
 
 | gem | description |
 |-----|-------------|
+| [`administrate-tailwind-theme`](https://github.com/Eth3rnit3/administrate-tailwind-theme) | Rails administrate admin engine, with Tailwind CSS styling and several custom fields. |
 | [`administrate-bootstrap`](https://github.com/jkpchang/administrate-bootstrap) | Rails administrate admin engine, with Bootstrap styling and several custom fields. |
 | [`administrate-bootstrap-theme`](https://github.com/blocknotes/administrate-bootstrap-theme) | Yet another Bootstrap theme, but installable only via CSS/JS assets |
 | [`administrate-materialize-theme`](https://github.com/blocknotes/administrate-materialize-theme) | A Material theme for Administrate based on Materialize framework |
