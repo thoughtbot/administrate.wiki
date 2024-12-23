@@ -15,7 +15,6 @@ These gems add new features to `Administrate`.
 | [`administrate-serialized_fields`](https://github.com/XPBytes/administrate-serialized_fields) | Automatically deserialize administrate fields on form submit. |
 | [`administrate_collapsible_navigation`](https://github.com/SourceLabsLLC/administrate_collapsible_navigation) | Collapsible navigation sidebar |
 | [`administrate_batch_actions`](https://github.com/SourceLabsLLC/administrate_batch_actions) | Batch / bulk actions plugin for Administrate |
-|[`administrate-field-button`](https://github.com/jubilee2/administrate-field-button)|Add flexible, conditional buttons to Administrate dashboards|
 
 ## Fields
 
@@ -28,6 +27,7 @@ Various new fields, alphabetically ordered by gem name.
 | [`administrate-field-belongs_to_search`](https://github.com/fishbrain/administrate-field-belongs_to_search) | Add support to search through (potentially large) belongs_to associations in your Administrate dashboards. |
 | [`administrate-field-boolean_emoji`](https://github.com/zooppa/administrate-field-boolean_emoji) | A plugin to visually display **boolean** fields in Administrate |
 | [`administrate-field-boolean_to_yes_no`](https://github.com/headwayio/administrate-field-boolean_to_yes_no) | Custom Administrate field boolean_to_yes_no |
+|[`administrate-field-button`](https://github.com/jubilee2/administrate-field-button)|Add flexible, conditional buttons to Administrate dashboards|
 | [`administrate-field-carrierwave`](https://github.com/zooppa/administrate-field-carrierwave) | A plugin to manage **Carrierwave** attachments in Administrate |
 | [`adminsitrate-field-code`](https://github.com/XPBytes/administrate-field-code) | A text field that shows a **code** block. |
 | [`administrate-field-ckeditor`](https://github.com/jemcode/administrate-field-ckeditor) | Plugin for adding **ckeditor** support in Administrate |
