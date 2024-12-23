@@ -15,6 +15,7 @@ These gems add new features to `Administrate`.
 | [`administrate-serialized_fields`](https://github.com/XPBytes/administrate-serialized_fields) | Automatically deserialize administrate fields on form submit. |
 | [`administrate_collapsible_navigation`](https://github.com/SourceLabsLLC/administrate_collapsible_navigation) | Collapsible navigation sidebar |
 | [`administrate_batch_actions`](https://github.com/SourceLabsLLC/administrate_batch_actions) | Batch / bulk actions plugin for Administrate |
+|[`administrate-field-button`](https://github.com/jubilee2/administrate-field-button)|Add flexible, conditional buttons to Administrate dashboards|
 
 ## Fields
 
